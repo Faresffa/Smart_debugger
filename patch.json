@@ -1,0 +1,1 @@
+"{\n  \"replacement\": null,\n   \"delete_line\": 5,\n   \"add_before\": null,\n   \"add_after\": null,\n   \"new_line\": null,\n   \"explanation\": \"Erreur de syntaxe due à un deux-points après la fonction print\"\n}"
